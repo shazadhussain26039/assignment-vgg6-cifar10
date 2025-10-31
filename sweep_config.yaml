@@ -1,0 +1,22 @@
+program: train_vgg6.py
+method: bayes
+metric:
+  name: val_acc
+  goal: maximize
+parameters:
+  activation:
+    values: [relu, sigmoid, tanh, silu, gelu, leaky_relu]
+  optimizer:
+    values: [sgd, adam, rmsprop, nadam, adadelta, adagrad]
+  batch_size:
+    values: [64, 128, 256]
+  lr:
+    values: [0.001, 0.01, 0.1]
+  epochs:
+    values: [10, 20, 30, 60, 90]
+  seed:
+    value: 42
+  momentum:
+    value: 0.9
+  weight_decay:
+    value: 5e-4
