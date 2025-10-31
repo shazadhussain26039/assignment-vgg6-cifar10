@@ -21,7 +21,10 @@ os.makedirs(BASE_DIR, exist_ok=True)
 eg:
 ```python
 %%writefile hello.py
-content of the specific file cloned from above project
+#content of the specific file cloned from above project
+import torch
+...
+...
 ```
 
 2. Run a quick baseline
