@@ -1,24 +1,6 @@
 # assignment-vgg6-cifar10
 This assignment focuses on exploring VGG6 on CIFAR-10 with different configurations and analyzing model performance based on these configurations.
 
-File Structure:
-VGG6_CIFAR10/
-│
-├─ data/                     # (optional) folder where CIFAR‑10 will be downloaded
-│
-├─ checkpoints/              # saved model checkpoints (e.g. best_model.pth)
-│
-├─ plots/                    # loss‑/accuracy PNGs generated after training
-│
-├─ model_vgg6.py             # VGG‑6 architecture with selectable activation
-├─ utils.py                  # seed setting, checkpoint saving, plot utilities
-├─ train_vgg6.py             # training script (argument parser, logging, W&B)
-├─ test_vgg6.py              # test‑set evaluation script
-│
-├─ sweep_config.yaml         # W&B sweep definition (hyper‑parameter space + early‑terminate)
-├─ run_sweep.py              # registers the sweep & launches a wandb agent
-├─ analyze_results.py        # pulls finished runs, builds a DataFrame, prints best config
-
 ## Steps to run/replicate the results in colab:
 1. Setup the work dir in colab.
 ```python
