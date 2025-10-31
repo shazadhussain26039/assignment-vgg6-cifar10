@@ -16,7 +16,13 @@ BASE_DIR = '/content/drive/MyDrive/VGG6_CIFAR10'
 os.makedirs(BASE_DIR, exist_ok=True)
 %cd $BASE_DIR
 ```
-`Make sure to have the files model_vgg6.py, utils.py, train_vgg6.py, test_vgg6.py, sweep_config.yaml, run_sweep.py, analyze_results.py in your mounted workdir`
+`Make sure to have the files model_vgg6.py, utils.py, train_vgg6.py, test_vgg6.py, sweep_config.yaml, run_sweep.py, analyze_results.py in your mounted workdir here it's VGG6_CIFAR10`
+`Or you can simply run the %%writefile cells directly into notebook, which will create the files for you`
+eg:
+```python
+%%writefile hello.py
+content of the specific file cloned from above project
+```
 
 2. Run a quick baseline
 ```python
